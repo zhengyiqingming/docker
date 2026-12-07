@@ -32,6 +32,9 @@ services:
       MIGRATION_ENABLED: 'true'
       # JWT加密秘钥
       JWT_SECRET_KEY: O2QrSHowj3kGqdh0UBztEZAD6bpTPNRx
+      # 服务配置
+      SERVICE_IP: 43.139.154.212
+      SERVICE_API_PREFIX: https://yunwangluokeji.icu/api
       # CSRF校验开关
       WTF_CSRF_ENABLED: 'false'
       # SQLAlchemy数据库配置
@@ -112,6 +115,9 @@ services:
       CELERY_WORKER_AMOUNT: 1  #worker进程数量
       # 数据库迁移配置
       MIGRATION_ENABLED: 'false'
+      # 服务配置
+      SERVICE_IP: 43.139.154.212
+      SERVICE_API_PREFIX: https://yunwangluokeji.icu/api
       # JWT加密秘钥
       JWT_SECRET_KEY: O2QrSHowj3kGqdh0UBztEZAD6bpTPNRx
       # CSRF校验开关
