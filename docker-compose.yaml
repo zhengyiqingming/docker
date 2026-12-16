@@ -75,7 +75,7 @@ services:
       # LangSmith配置
       LANGCHAIN_TRACING_V2: 'true'
       LANGCHAIN_ENDPOINT: https://api.smith.langchain.com
-      LANGCHAIN_API_KEY: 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
+      LANGCHAIN_API_KEY: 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
       LANGCHAIN_PROJECT: LLMOpsDev
       # HuggingFace配置
       TRANSFORMERS_OFFLINE: 0
@@ -160,7 +160,7 @@ services:
       # LangSmith配置
       LANGCHAIN_TRACING_V2: 'true'
       LANGCHAIN_ENDPOINT: https://api.smith.langchain.com
-      LANGCHAIN_API_KEY: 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
+      LANGCHAIN_API_KEY: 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
       LANGCHAIN_PROJECT: LLMOpsDev
       # HuggingFace配置
       TRANSFORMERS_OFFLINE: 0
